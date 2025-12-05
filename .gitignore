@@ -1,0 +1,6 @@
+prepare_model.py
+client/__pycache__
+server/__pycache__
+protos/__pycache__
+models/__pycache__
+__pycache__/
